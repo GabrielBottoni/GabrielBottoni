@@ -1,35 +1,22 @@
-# Olá, sou Gabriel Bottoni! 👋
+# Olá, eu sou o Gabriel Alves Bottoni
 
-Sou um desenvolvedor Fullstack apaixonado por criar soluções eficientes e escaláveis. Tenho experiência em uma variedade de tecnologias, incluindo front-end, back-end e banco de dados. Sempre buscando aprender e evoluir para entregar os melhores resultados.
+Engenheiro de Computação em transição para Análise de Dados, com experiência em sistemas web, consultas SQL básicas e acompanhamento de métricas operacionais.
 
-## Tecnologias que uso ⚙️
+Na FIOCRUZ, trabalhei com métricas de chamados por meio de consultas SQL integradas ao sistema de suporte de TI, monitorando chamados abertos por dia, mês e ano. Também atuei com desenvolvimento e manutenção de sistemas web, APIs REST, levantamento de requisitos e documentação técnica.
 
-### Front-End
-- **HTML5** - Estrutura e semântica para páginas web.
-- **CSS3** - Estilos e layouts responsivos.
-- **JavaScript** - Lógica e interatividade no front-end.
-- **React.js** - Bibliotecas e frameworks para construir interfaces ricas.
-- **Vite** - Ferramenta de build e desenvolvimento rápido.
+## Foco atual
+- Análise de dados e indicadores
+- Excel (básico a intermediário: PROCV/PROCX, SOMASES e gráficos)
+- SQL/MySQL (básico)
+- Python e Pandas (em aprendizado)
 
-### Back-End
-- **PHP** - Linguagem de script para desenvolvimento web.
-- **Laravel** - Framework PHP para aplicações robustas e seguras.
-- **Node.js** - Plataforma de JavaScript para back-end.
-- **Express.js** - Framework minimalista para Node.js.
+## Projeto em andamento
+- Análise de dados do e-commerce brasileiro Olist, com Python e Pandas, ainda em desenvolvimento.
 
-### Bancos de Dados
-- **SQL** - Bancos relacionais, incluindo MySQL e PostgreSQL.
-- **MongoDB** - Banco de dados NoSQL, ideal para dados não estruturados.
+## Formação
+- Pós-graduação em Desenvolvimento Web Full Stack — Instituto Infnet (2025)
+- Bacharelado em Engenharia de Computação — Universidade Candido Mendes, UCAM (2021–2024)
 
-## Projetos 🚀
-
-Aqui estão alguns dos meus projetos:
-
-- **[Mestre do Sabor](https://projeto-mit-1.vercel.app/)**: Aplicação de e-commerce com autenticação e painel administrativo.
-- **[Lotus Health](https://projeto-interfaces-zeta.vercel.app/)**: Plataforma de saúde com formulário dinâmico e validação de dados.
-- **[Portifólio](https://portifolio-cyan-ten-49.vercel.app/)**: Em breve, mais projetos estarão disponíveis!
-
-## Como me contatar 📬
-
-- **LinkedIn**: [Gabriel Bottoni](https://www.linkedin.com/in/gabrielbottoni/)
-
+## Contato
+- LinkedIn: https://www.linkedin.com/in/gabrielbottoni
+- E-mail: gabrielbottoni000@gmail.com
